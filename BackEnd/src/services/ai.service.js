@@ -1,4 +1,6 @@
 import { Groq } from 'groq-sdk';
+import dotenv from 'dotenv';
+dotenv.config();
 
 // Initialize Groq client
 // IMPORTANT: You must add GROQ_API_KEY to your .env file

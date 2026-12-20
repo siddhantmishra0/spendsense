@@ -2,7 +2,6 @@ import dotenv from "dotenv"
 import connectDB from "./src/db/index.js"
 import { app } from "./src/app.js"
 // import cors from "cors"
-import mongoose from "mongoose"
 // import UserModel from "./models/user.model.js"
 dotenv.config({
   path: "./.env"
