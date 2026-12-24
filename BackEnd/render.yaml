@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: expensetracker-backend
+    name: spendsense-backend
     env: node
     plan: free
     buildCommand: npm install
@@ -8,12 +8,24 @@ services:
     envVars:
       - key: NODE_ENV
         value: production
-      - key: FRONTEND_URL
+      # Render automatically injects PORT at runtime
+      - key: CORS_ORIGIN
         value: https://your-frontend-app.vercel.app
-        # Replace with your actual Vercel domain
-      - key: DATABASE_URL
-        # Add your database connection string here
+        # Replace with your actual deployed frontend domain
+      - key: MONGODB_URL
+        # MongoDB connection string (without trailing slash or database name)
         sync: false
-      - key: JWT_SECRET
-        # Add your JWT secret here
+      - key: DB_NAME
+        # Target database name
+        sync: false
+      - key: ACCESS_TOKEN_SECRET
+        sync: false
+      - key: REFRESH_TOKEN_SECRET
+        sync: false
+      - key: ACCESS_TOKEN_EXPIRY
+        value: 1d
+      - key: REFRESH_TOKEN_EXPIRY
+        value: 10d
+      - key: GROQ_API_KEY
+        # Required for AI assistant, insights, categorization, and receipt parsing
         sync: false
