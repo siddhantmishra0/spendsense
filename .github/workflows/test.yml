@@ -10,16 +10,16 @@ jobs:
   test-backend:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
-    - name: Use Node.js 18.x
-      uses: actions/setup-node@v3
+    - uses: actions/checkout@v4
+    - name: Use Node.js 22.x
+      uses: actions/setup-node@v4
       with:
-        node-version: 18.x
+        node-version: 22.x
         cache: 'npm'
         cache-dependency-path: BackEnd/package-lock.json
     - name: Install dependencies
       working-directory: ./BackEnd
-      run: npm install
+      run: npm ci
     - name: Run Backend Tests
       working-directory: ./BackEnd
       run: npm test
@@ -27,16 +27,16 @@ jobs:
   test-frontend:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
-    - name: Use Node.js 18.x
-      uses: actions/setup-node@v3
+    - uses: actions/checkout@v4
+    - name: Use Node.js 22.x
+      uses: actions/setup-node@v4
       with:
-        node-version: 18.x
+        node-version: 22.x
         cache: 'npm'
         cache-dependency-path: FrontEnd/package-lock.json
     - name: Install dependencies
       working-directory: ./FrontEnd
-      run: npm install
+      run: npm ci
     - name: Run Frontend Tests
       working-directory: ./FrontEnd
-      run: npm run test
+      run: npm test

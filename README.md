@@ -50,14 +50,14 @@ It combines everyday expense tracking, budgets, savings goals, and reporting wit
 - **PWA**: `vite-plugin-pwa`
 
 ### Backend
-- **Framework**: Node.js (`>=18.0.0`) + Express 5
+- **Framework**: Node.js (`>=20.19.0`) + Express 5
 - **Database**: MongoDB + Mongoose 8
 - **AI Integration**: Groq SDK (`openai/gpt-oss-120b` model)
 - **Authentication**: JWT (`jsonwebtoken`, HttpOnly access & refresh cookies), `cookie-parser`, & `bcrypt`
 - **Testing**: Vitest 4, Supertest, `mongodb-memory-server`
 
 ### CI/CD
-- **GitHub Actions** (`.github/workflows/test.yml`): Automated frontend and backend test runs on pushes and pull requests to `main` using Node.js 18.x.
+- **GitHub Actions** (`.github/workflows/test.yml`): Automated frontend and backend test runs on pushes and pull requests to `main` using Node.js 22.x.
 
 ---
 
@@ -112,7 +112,7 @@ spendsense/
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js (`>=18.0.0`) & npm (`>=9.0.0`)
+- Node.js (`>=20.19.0`) & npm (`>=9.0.0`)
 - MongoDB instance (local or Atlas)
 - **Groq API Key** (required for AI Assistant, insights, categorization, and receipt parsing)
 
