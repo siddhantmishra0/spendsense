@@ -172,4 +172,3 @@ Both backend and frontend use **Vitest**.
 ---
 
 *SpendSense – Because your financial data deserves next-generation intelligence.*
-[![Architecture diagram of siddhantmishra0/spendsense](https://gitdiagram.com/siddhantmishra0/spendsense/diagram.png)](https://gitdiagram.com/siddhantmishra0/spendsense?utm_source=readme&utm_medium=picture)
